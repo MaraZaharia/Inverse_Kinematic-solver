@@ -5,6 +5,6 @@ This is a geometric inverse kinematic solver. At the moment, only for 2D, 2-join
 
 **Current status:**   V.2 is underway, which will include python visualisation and addition of the third dimension.
 
-- [ x ] Implement separate configuration visulisation.
-- [ x ] Add animation between between 2 configurations.
-- [ x ] Add animation for reaching configurations.
+- [ ] Update solver code and visualisation to accept 3 dimensions.
+- [ ] Represent angles inside of the visualiser.
+- [ ] Improve text input, graphics and debug panel.
